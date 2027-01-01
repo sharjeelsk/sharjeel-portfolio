@@ -7,8 +7,8 @@ import Instagram from '../../assets/contact-icons/instagram.svg'
 export default function Contact() {
   return (
     <section id="contact" className={styles.contact}>
-        <h1>Catch Me On Your Favorite Platform</h1>
-        <p>Want to connect? Just tap an icon and let’s make it happen — whether it’s a quick hello, a collaboration, or a deep conversation.</p>
+        <h2>Get in touch</h2>
+        <p>I’m based in Pune, India, and open to relocation. LinkedIn or email is the quickest way to reach me.</p>
 
         <div className={styles.contactIcons}>
             <a href="https://www.linkedin.com/in/sharjeelsktg/" target="_blank" rel="noreferrer">

@@ -4,9 +4,8 @@ import Skills from './sections/skills/Skills'
 
 
 import "./styles/main.scss"
-import Timeline from './sections/timeline/Timeline'
+import Experience from './sections/experience/Experience'
 import Contact from './sections/contact/Contact'
-import CustomCursor from './components/CustomCursor/CustomCursor'
 import Projects from './sections/projects/Projects'
 import Navbar from './components/Navbar/Navbar'
 import AOS from 'aos';
@@ -36,7 +35,7 @@ export default function App() {
     <Navbar />
     <Hero />
     <Skills />
-    <Timeline />
+    <Experience />
     <Projects />
     <Contact />
   </div>

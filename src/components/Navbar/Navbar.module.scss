@@ -26,6 +26,10 @@
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
   color: variables.$primary;
   font-family: variables.$big-shoulders;
   font-size: 2rem;
@@ -34,6 +38,11 @@
   text-decoration: none;
   text-transform: uppercase;
   white-space: nowrap;
+
+  img {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
 }
 
 .navLinks {
@@ -84,6 +93,7 @@
 
 @media (max-width: 768px) {
   .header {
+    position: relative; // the stacked menu is too tall to stay pinned on phones
     padding: 0.75rem 1rem 0;
   }
 

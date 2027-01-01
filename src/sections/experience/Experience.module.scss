@@ -1,0 +1,127 @@
+@use '../../styles/variables';
+
+.experience {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 2rem;
+
+  h2 {
+    margin: 0 0 2rem;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+  }
+}
+
+.roles {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.role {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 2rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+
+  h3 {
+    margin: 0;
+    font-size: 1.5rem;
+
+    span {
+      color: #5bb4ff;
+      font-weight: 500;
+
+      &::before {
+        content: '· ';
+        color: rgba(238, 238, 238, 0.5);
+      }
+    }
+  }
+}
+
+.period {
+  margin: 0.3rem 0 0;
+  color: rgba(238, 238, 238, 0.75);
+  font-weight: 400;
+}
+
+.context {
+  margin: 0.35rem 0 0;
+  color: rgba(238, 238, 238, 0.75);
+}
+
+.points {
+  max-width: 75ch;
+  margin: 0.9rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+
+  li + li {
+    margin-top: 0.5rem;
+  }
+
+  li::marker {
+    color: variables.$tertiary;
+  }
+}
+
+.product {
+  margin-top: 1.25rem;
+
+  h4 {
+    margin: 0;
+    font-size: 1.2rem;
+
+    span {
+      margin-left: 0.4rem;
+      color: rgba(238, 238, 238, 0.75);
+      font-size: 1rem;
+      font-weight: 400;
+    }
+  }
+
+  .points {
+    margin-top: 0.5rem;
+  }
+}
+
+.origin {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  line-height: 1.65;
+
+  h3 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  p {
+    max-width: 80ch;
+    margin: 0.6rem 0 0;
+    font-size: 1.05rem;
+  }
+
+  .education {
+    color: rgba(238, 238, 238, 0.75);
+  }
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 3rem 1rem 1rem;
+  }
+
+  .role {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .product h4 span {
+    display: block;
+    margin-left: 0;
+  }
+}
