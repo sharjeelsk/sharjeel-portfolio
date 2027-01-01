@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-My personal portfolio website built with React to showcase my skills, experience, and work as a Full-Stack Engineer.
+My personal portfolio website built with React to showcase my skills, experience, and work as a Senior Full Stack AI Engineer.
 
 Live: https://www.sharjeelshaikh.dev/
 
@@ -10,7 +10,7 @@ Live: https://www.sharjeelshaikh.dev/
 
 - React.js
 - JavaScript (ES6+)
-- Tailwind CSS
+- SCSS modules
 - Framer Motion
 - Vite
 
@@ -27,3 +27,6 @@ Live: https://www.sharjeelshaikh.dev/
 
 ---
 
+## Updating Content
+
+Skills, experience and projects live in `src/data/`. The downloadable resume is `public/Sharjeel_Shaikh_Resume.pdf`; keep phone numbers and client names out of it.

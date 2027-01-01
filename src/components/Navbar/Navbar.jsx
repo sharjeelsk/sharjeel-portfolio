@@ -4,7 +4,7 @@ import styles from './Navbar.module.scss';
 const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Journey', href: '#journey' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects', featured: true },
   { label: 'Contact', href: '#contact' },
 ];
@@ -14,7 +14,8 @@ export default function Navbar() {
     <header className={styles.header}>
       <nav className={styles.navbar} aria-label="Primary navigation">
         <a className={styles.brand} href="#home">
-          Sharjeel.dev
+          <img src="/favicon.svg" alt="" />
+          Sharjeel Shaikh
         </a>
 
         <div className={styles.navLinks}>
