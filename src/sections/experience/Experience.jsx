@@ -19,7 +19,7 @@ export default function Experience() {
 
       <ol className={styles.roles}>
         {roles.map((role) => (
-          <li key={role.company} className={styles.role} data-aos="fade-up">
+          <li key={role.company} className={styles.role}>
             <p className={styles.period}>{role.period}</p>
             <div>
               <h3>

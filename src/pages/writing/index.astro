@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import Topics from '../../components/Topics.astro';
+import { getPosts } from '../../lib/posts';
+
+const posts = await getPosts();
+const topics = [...new Set(posts.flatMap((post) => post.data.topics))].sort();
+---
+
+<Base title="Writing | Sharjeel Shaikh" description="Articles by Sharjeel Shaikh on AI agents, RAG and building production software.">
+  <main class="page">
+    <h1>Writing</h1>
+    {posts.length === 0 && <p>The first articles are being written. Check back soon.</p>}
+    {posts.length > 0 && <Topics topics={topics} />}
+    <PostList posts={posts} />
+  </main>
+</Base>

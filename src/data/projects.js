@@ -1,10 +1,10 @@
-import altriumPoster from '../assets/project-images/altrium-intake.webp';
-import altriumClip from '../assets/project-images/altrium-intake.mp4';
-import altriumCompare from '../assets/project-images/altrium-compare.webp';
-import cashx from '../assets/project-images/cashx.webp';
-import cleverpe from '../assets/project-images/cleverpe.webp';
-import zeetv from '../assets/project-images/zeetv.webp';
-import tgcrypt from '../assets/project-images/tgcrypt.webp';
+import altriumPoster from '../assets/project-images/altrium-intake.webp?url';
+import altriumClip from '../assets/project-images/altrium-intake.mp4?url';
+import altriumCompare from '../assets/project-images/altrium-compare.webp?url';
+import cashx from '../assets/project-images/cashx.webp?url';
+import cleverpe from '../assets/project-images/cleverpe.webp?url';
+import zeetv from '../assets/project-images/zeetv.webp?url';
+import tgcrypt from '../assets/project-images/tgcrypt.webp?url';
 
 export const featuredProjects = [
   {
