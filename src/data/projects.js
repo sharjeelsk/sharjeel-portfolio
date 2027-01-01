@@ -35,7 +35,7 @@ export const featuredProjects = [
     // copy without written permission, so keep this to plain text and a link.
     followUp: {
       title: 'What came next: Alpha Cash',
-      text: 'In July 2025, Nasdaq-listed Alpha Modus announced an exclusive US licence for CashX kiosks and apps. It went on to launch its own cash access service, Alpha Cash, in July 2026.',
+      text: 'In July 2025, Nasdaq-listed Alpha Modus announced an exclusive US licence for CashX kiosks and apps. That agreement ended in September 2025, and Alpha Modus launched its own cash access service, Alpha Cash, in July 2026.',
       points: [
         { title: 'App and prepaid card', text: 'Deposit checks from a phone, then spend with a virtual or physical prepaid Mastercard.' },
         { title: 'Retail kiosks', text: 'Load cash and deposit checks in store. The rollout started in Texas.' },
