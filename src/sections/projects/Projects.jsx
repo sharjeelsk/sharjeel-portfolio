@@ -29,26 +29,11 @@ function FeaturedProject({ project }) {
           <p className={styles.stack}>{project.stack}</p>
           <p className={styles.description}>{project.description}</p>
 
-          {project.milestone && (
-            <p className={styles.milestone}>
-              {project.milestone.text}{' '}
-              <a href={project.milestone.url} target="_blank" rel="noreferrer">
-                {project.milestone.linkLabel}
-              </a>
-            </p>
-          )}
-
           <ul className={styles.stats}>
             {project.stats.map((stat) => (
               <li key={stat}>{stat}</li>
             ))}
           </ul>
-
-          {project.url && (
-            <a className={styles.projectLink} href={project.url} target="_blank" rel="noreferrer">
-              Visit {project.name}
-            </a>
-          )}
         </div>
       </div>
 
@@ -63,6 +48,30 @@ function FeaturedProject({ project }) {
             ))}
           </dl>
           <img src={project.still.src} alt={project.still.alt} loading="lazy" />
+        </div>
+      )}
+
+      {project.followUp && (
+        <div className={styles.followUp}>
+          <h4>{project.followUp.title}</h4>
+          <p>{project.followUp.text}</p>
+          <dl>
+            {project.followUp.points.map((item) => (
+              <div key={item.title}>
+                <dt>{item.title}</dt>
+                <dd>{item.text}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className={styles.followUpLinks}>
+            <a className={styles.projectLink} href={project.followUp.link.url} target="_blank" rel="noreferrer">
+              {project.followUp.link.label}
+            </a>
+            <a href={project.followUp.source.url} target="_blank" rel="noreferrer">
+              {project.followUp.source.label}
+            </a>
+          </div>
+          <p className={styles.note}>{project.followUp.note}</p>
         </div>
       )}
     </article>

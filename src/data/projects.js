@@ -30,13 +30,24 @@ export const featuredProjects = [
     description:
       'A platform that digitizes cash for underbanked users across kiosks, mobile apps and a back-office system. I led the end-to-end build, including real-time cash loading, settlements and kiosk-level access control.',
     image: { src: cashx, alt: 'CashX website and mobile app' },
-    milestone: {
-      text: 'Licensed in the US by Nasdaq-listed Alpha Modus in 2025.',
-      linkLabel: 'Read the announcement',
-      url: 'https://www.globenewswire.com/news-release/2025/07/23/3120226/0/en/Alpha-Modus-NASDAQ-AMOD-Secures-Exclusive-National-Rights-to-Deploy-CashXAI-s-AI-Driven-Financial-Kiosks-Aimed-to-Serve-60M-Underbanked-in-America.html',
-    },
     stats: ['~60% faster deployments', '40% faster issue resolution'],
-    url: 'https://cashx.ai/',
+    // Alpha Cash belongs to Alpha Modus. Its terms bar reusing its logo, images or
+    // copy without written permission, so keep this to plain text and a link.
+    followUp: {
+      title: 'What came next: Alpha Cash',
+      text: 'In July 2025, Nasdaq-listed Alpha Modus announced an exclusive US licence for CashX kiosks and apps. It went on to launch its own cash access service, Alpha Cash, in July 2026.',
+      points: [
+        { title: 'App and prepaid card', text: 'Deposit checks from a phone, then spend with a virtual or physical prepaid Mastercard.' },
+        { title: 'Retail kiosks', text: 'Load cash and deposit checks in store. The rollout started in Texas.' },
+        { title: 'Everyday services', text: 'Send money, top up phones and buy gift cards, without needing a traditional bank account.' },
+      ],
+      link: { label: 'Visit Alpha Cash', url: 'https://www.alphacash.ai/' },
+      source: {
+        label: 'Read the 2025 licence announcement',
+        url: 'https://www.globenewswire.com/news-release/2025/07/23/3120226/0/en/Alpha-Modus-NASDAQ-AMOD-Secures-Exclusive-National-Rights-to-Deploy-CashXAI-s-AI-Driven-Financial-Kiosks-Aimed-to-Serve-60M-Underbanked-in-America.html',
+      },
+      note: 'My work was on CashX. Alpha Cash is owned and operated by Alpha Modus, and this site is not affiliated with or endorsed by it.',
+    },
   },
 ];
 
