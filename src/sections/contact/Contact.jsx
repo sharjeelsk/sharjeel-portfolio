@@ -1,8 +1,8 @@
 import React from 'react'
 import styles from './Contact.module.scss'
-import Gmail from '../../assets/contact-icons/gmail.svg'
-import LinkedIn from '../../assets/contact-icons/linkedin.svg'
-import Instagram from '../../assets/contact-icons/instagram.svg'
+import Gmail from '../../assets/contact-icons/gmail.svg?url'
+import LinkedIn from '../../assets/contact-icons/linkedin.svg?url'
+import Instagram from '../../assets/contact-icons/instagram.svg?url'
 
 export default function Contact() {
   return (

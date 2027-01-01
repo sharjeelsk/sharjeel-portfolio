@@ -50,6 +50,11 @@ section[id] {
   left: 0;
   z-index: 0;
   pointer-events: none;
+
+  // Keep the stars from competing with long text
+  &.dim {
+    opacity: 0.3;
+  }
 }
 
 #stars, #stars2, #stars3 {
@@ -146,4 +151,89 @@ section[id] {
 * {
   scrollbar-width: thin;
   scrollbar-color: #4E4FEB transparent;
+}
+
+/* Shared by the writing, resources and 404 pages */
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+
+  > h1 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+  }
+
+  > h2 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+  }
+
+  @media (max-width: 600px) {
+    padding: 2.5rem 1rem;
+  }
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #7cc4ff;
+  font-weight: 400;
+}
+
+.prose {
+  font-size: 1.2rem;
+  font-weight: 350;
+  line-height: 1.7;
+
+  h2 {
+    margin: 2.5rem 0 0.75rem;
+    font-size: 1.8rem;
+    line-height: 1.25;
+  }
+
+  h3 {
+    margin: 2rem 0 0.5rem;
+    font-size: 1.4rem;
+  }
+
+  a {
+    color: #7cc4ff;
+  }
+
+  li + li {
+    margin-top: 0.5rem;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  pre {
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    overflow-x: auto;
+  }
+
+  :not(pre) > code {
+    padding: 0.1em 0.35em;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.12);
+    font-size: 0.85em;
+  }
+
+  blockquote {
+    margin: 1.5rem 0;
+    padding: 0.75rem 1.25rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.07);
+
+    p {
+      margin: 0;
+    }
+  }
 }

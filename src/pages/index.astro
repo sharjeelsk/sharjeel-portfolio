@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import Hero from '../sections/hero/Hero';
+import Skills from '../sections/skills/Skills';
+import Experience from '../sections/experience/Experience';
+import Projects from '../sections/projects/Projects';
+import Contact from '../sections/contact/Contact';
+import { getPosts } from '../lib/posts';
+
+const latest = (await getPosts()).slice(0, 3);
+---
+
+<Base>
+  <main>
+    <Hero />
+    <Skills />
+    <Experience />
+    <Projects />
+    {
+      latest.length > 0 && (
+        <section class="page" id="writing">
+          <h2>Latest writing</h2>
+          <PostList posts={latest} />
+          <a class="text-link" href="/writing/">See all writing</a>
+        </section>
+      )
+    }
+    <Contact />
+  </main>
+</Base>

@@ -1,0 +1,10 @@
+[
+  { "id": "effective-agents", "group": "AI agents", "title": "Building effective agents", "url": "https://www.anthropic.com/engineering/building-effective-agents", "why": "A clear breakdown of workflows and agents, and when each one is worth the added complexity." },
+  { "id": "crewai", "group": "AI agents", "title": "CrewAI documentation", "url": "https://docs.crewai.com/", "why": "The framework behind the Router, Discovery and Chat agents in Altrium AI." },
+  { "id": "langgraph", "group": "AI agents", "title": "LangGraph overview", "url": "https://docs.langchain.com/oss/python/langgraph/overview", "why": "Stateful agent workflows built as graphs, with persistence, streaming and human review steps." },
+  { "id": "mcp", "group": "AI agents", "title": "Model Context Protocol", "url": "https://modelcontextprotocol.io/", "why": "The open standard for connecting AI applications to tools and data." },
+  { "id": "codex-skills", "group": "AI coding tools", "title": "Codex: build skills", "url": "https://learn.chatgpt.com/docs/build-skills", "why": "How to package project knowledge so a coding agent loads it only when a task needs it." },
+  { "id": "pinecone-rag", "group": "RAG and documents", "title": "Retrieval-Augmented Generation", "url": "https://www.pinecone.io/learn/retrieval-augmented-generation/", "why": "An introduction to why retrieval helps with hallucinations and outdated knowledge." },
+  { "id": "pdfplumber", "group": "RAG and documents", "title": "pdfplumber", "url": "https://github.com/jsvine/pdfplumber", "why": "Pulls text and tables out of PDFs in Python, with the position of every character and line." },
+  { "id": "fastapi", "group": "Backend", "title": "FastAPI documentation", "url": "https://fastapi.tiangolo.com/", "why": "Python APIs built on type hints, with a quick-start you can follow in one sitting." }
+]

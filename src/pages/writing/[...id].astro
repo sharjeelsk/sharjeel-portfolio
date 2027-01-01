@@ -1,0 +1,63 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate, getPosts, topicSlug } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { title, description, date, updated, topics, draft } = post.data;
+const { Content } = await render(post);
+---
+
+<Base title={`${title} | Sharjeel Shaikh`} description={description} type="article" published={date}>
+  <main class="page">
+    <article>
+      <header>
+        <h1>{title}</h1>
+        <p class="lead">{description}</p>
+        <p class="meta">
+          {draft && <strong>Draft, not on the live site</strong>}
+          <time datetime={date.toISOString()}>{formatDate(date)}</time>
+          {updated && <span>Updated {formatDate(updated)}</span>}
+          {topics.map((topic) => <a href={`/writing/topics/${topicSlug(topic)}/`}>{topic}</a>)}
+        </p>
+      </header>
+      <div class="prose"><Content /></div>
+      <a class="text-link" href="/writing/">All writing</a>
+    </article>
+  </main>
+</Base>
+
+<style>
+  article {
+    max-width: 46rem;
+    margin: 0 auto;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(2.3rem, 5vw, 3.2rem);
+    line-height: 1.15;
+  }
+  .lead {
+    margin: 1rem 0 0;
+    font-size: 1.25rem;
+    line-height: 1.6;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 1rem 0 2.5rem;
+    color: rgba(238, 238, 238, 0.75);
+  }
+  .meta a {
+    color: #7cc4ff;
+  }
+  .meta strong {
+    color: #ffd479;
+  }
+</style>

@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostList from '../../../components/PostList.astro';
+import Topics from '../../../components/Topics.astro';
+import { getPosts, topicSlug } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const topics = [...new Set(posts.flatMap((post) => post.data.topics))].sort();
+  return topics.map((topic) => ({
+    params: { topic: topicSlug(topic) },
+    props: { topic, topics, posts: posts.filter((post) => post.data.topics.includes(topic)) },
+  }));
+}
+
+const { topic, topics, posts } = Astro.props;
+---
+
+<Base title={`${topic} | Sharjeel Shaikh`} description={`Articles by Sharjeel Shaikh about ${topic}.`}>
+  <main class="page">
+    <h1>Writing</h1>
+    <Topics topics={topics} current={topic} />
+    <PostList posts={posts} />
+  </main>
+</Base>
